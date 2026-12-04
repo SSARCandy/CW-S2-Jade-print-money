@@ -1,0 +1,4 @@
+# 在 Python 3.12 / Windows 11 上用過的版本：opencv 4.13、numpy 1.26、easyocr 1.7
+opencv-python
+numpy
+easyocr

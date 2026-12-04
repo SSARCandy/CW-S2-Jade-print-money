@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+
+# 執行時產生的：記錄檔、出錯時存的遊戲截圖（裡面會有 UID）
+jade.log
+debug/
